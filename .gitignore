@@ -1,0 +1,14 @@
+# Entorno virtual y archivos que python genera solo
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos de prueba y resultado que no deben subirse
+*.pdf
+*.docx
+!tests/**/*.pdf
+
+# Editores
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+#Git guarda los saltos de linea iguales sin importat si usas windows o linux
+* text=auto
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
