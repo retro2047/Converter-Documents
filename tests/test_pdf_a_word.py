@@ -12,7 +12,7 @@ def test_convierte_y_converva_texto(pdf_a, tmp_path):
 
 
 def test_aplica_margen_y_fuente(pdf_a, tmp_path):
-    salida = pdf_a_word(pdf_a, tmp_path / "salida.docx", config_secciones=[{"Seccion": 0, "margen_cm": 3.0, "fuente": "Arial"}])
+    salida = pdf_a_word(pdf_a, tmp_path / "salida.docx", config_secciones=[{"seccion": 0, "margen_cm": 3.0, "fuente": "Arial"}])
     assert listar_secciones(salida)[0]["margenes_cm"] == [3.0, 3.0, 3.0, 3.0]
     
 def test_rechaza_archivo_falso(archivo_falso, tmp_path):

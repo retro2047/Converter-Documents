@@ -13,5 +13,5 @@ def test_pide_al_menos_dos(pdf_a, tmp_path):
         unir_pdfs([pdf_a], tmp_path / "unido.pdf")
         
 def test_rechaza_archivo_falso(pdf_a, archivo_falso, tmp_path):
-    with pytest.raises(ErrorDeConversion, match="no es un pdf"):
+    with pytest.raises(ErrorDeConversion, match="no es un PDF"):
         unir_pdfs([pdf_a, archivo_falso], tmp_path / "unido.pdf")

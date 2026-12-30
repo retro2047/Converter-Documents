@@ -18,7 +18,7 @@ def crear_pdf(ruta, textos):
 
 @pytest.fixture
 def pdf_a(tmp_path):
-    return crear_pdf(tmp_path / "a.pd", ["A1", "A2", "A3"])
+    return crear_pdf(tmp_path / "a.pdf", ["A1", "A2", "A3"])
 
 @pytest.fixture
 def pdf_b(tmp_path):
